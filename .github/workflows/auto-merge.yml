@@ -4,7 +4,7 @@ on: pull_request
 
 jobs:
   dependabot:
-    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@a38088448bfd106dbabe9f3b88f8cc8c88aaec83 # v15.1.1
+    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@a271df8f463275a954a6e73cf3570cb4e2a874a2 # v20.5.0
     secrets:
       client_id: ${{ vars.STAFFBASE_ACTIONS_CLIENT_ID }}
       private_key: ${{ secrets.STAFFBASE_ACTIONS_PRIVATE_KEY }}
